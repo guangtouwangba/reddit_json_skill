@@ -11,7 +11,7 @@ Reddit provides a hidden JSON API by appending `/.json` to any Reddit post URL. 
 
 ## Companion Script
 
-This skill comes with a ready-to-use CLI script: `reddit_analyzer.py` (located in the same directory as this SKILL.md).
+This skill comes with a ready-to-use CLI script: `reddit_analyzer.py` (located in the project root).
 
 **Setup:**
 ```bash

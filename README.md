@@ -16,8 +16,8 @@ Uses Reddit's hidden `.json` endpoint: append `/.json` to any Reddit URL to get 
 ## Quick Start
 
 ```bash
-git clone https://github.com/yourname/reddit-json-analyzer.git
-cd reddit-json-analyzer
+git clone https://github.com/guangtouwangba/reddit_json_skill.git
+cd reddit_json_skill
 pip install -r requirements.txt
 ```
 
@@ -67,11 +67,11 @@ python reddit_analyzer.py analyze startups --limit 50 --deep 15 --output report.
 
 ## Use as a Claude Code Skill
 
-This project also works as a [Claude Code](https://docs.anthropic.com/en/docs/claude-code) skill. Copy or symlink the `SKILL.md` file into your skills directory:
+This project also works as a [Claude Code](https://docs.anthropic.com/en/docs/claude-code) skill. Copy or symlink `skills/reddit-json-hack.md` into your skills directory:
 
 ```bash
 # Example: add to your project's skills
-cp SKILL.md /path/to/your/project/.claude/skills/reddit-json-hack.md
+cp skills/reddit-json-hack.md /path/to/your/project/.claude/skills/
 ```
 
 Then Claude Code can use it to analyze Reddit data within conversations.

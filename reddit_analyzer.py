@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# MIT License - Copyright (c) 2026 Siqiu Chen
+# MIT License - Copyright (c) 2026 guangtouwangba
 """
 Reddit JSON Analyzer - Fetch and analyze Reddit data using the .json API hack.
 
